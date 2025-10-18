@@ -1,0 +1,16 @@
+{
+  "name": "websocket",
+  "version": "1.0.0",
+  "description": "Websocket",
+  "repository": {
+    "type": "git",
+    "url": "websocket-example"
+  },
+  "license": "ISC",
+  "author": "Sherzod Tohirov",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  }
+}
